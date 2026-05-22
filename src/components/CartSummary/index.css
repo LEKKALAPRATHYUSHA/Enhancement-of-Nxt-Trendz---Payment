@@ -1,0 +1,110 @@
+/* Write your CSS here */
+.cart-summary-container {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.cart-summary-content {
+  display: flex;
+  flex-direction: column;
+}
+
+.order-total-heading {
+  color: #616e7c;
+  font-family: Roboto;
+  font-size: 24px;
+  margin: 0;
+}
+
+.order-total-amount {
+  color: #171f46;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.items-in-cart-text {
+  color: #616e7c;
+  font-family: Roboto;
+  font-size: 16px;
+}
+
+.checkout-btn {
+  background-color: #0b69ff;
+  color: #ffffff;
+  border: none;
+  border-radius: 4px;
+  height: 40px;
+  cursor: pointer;
+  outline: none;
+}
+
+.popup-container {
+  background-color: #ffffff;
+  padding: 24px;
+  width: 320px;
+  border-radius: 8px;
+}
+
+.payment-heading {
+  font-size: 22px;
+  font-family: Roboto;
+  color: #171f46;
+  margin-bottom: 20px;
+}
+
+.payment-options-container {
+  display: flex;
+  flex-direction: column;
+}
+
+.payment-option {
+  margin-bottom: 12px;
+  font-size: 16px;
+  font-family: Roboto;
+  color: #334155;
+}
+
+.popup-summary-text {
+  font-size: 16px;
+  font-family: Roboto;
+  color: #475569;
+  margin-top: 12px;
+}
+
+.confirm-order-btn {
+  width: 100%;
+  height: 40px;
+  border: none;
+  border-radius: 4px;
+  background-color: #0b69ff;
+  color: #ffffff;
+  font-size: 14px;
+  font-family: Roboto;
+  cursor: pointer;
+  margin-top: 20px;
+}
+
+.confirm-order-btn:disabled {
+  background-color: #94a3b8;
+  cursor: not-allowed;
+}
+
+.success-message {
+  color: #00b300;
+  font-size: 16px;
+  font-family: Roboto;
+  font-weight: 500;
+  margin-top: 20px;
+}
+
+.close-popup-btn {
+  width: 100%;
+  height: 36px;
+  border: 1px solid #cbd5e1;
+  border-radius: 4px;
+  background-color: transparent;
+  color: #475569;
+  font-size: 14px;
+  cursor: pointer;
+  margin-top: 12px;
+}
